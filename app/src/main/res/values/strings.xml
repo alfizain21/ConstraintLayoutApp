@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ConstraintLayoutApp</string>
+    <string name="RemindHint">Masukkan judul pengingat</string>
+    <string name="SummaryHint">Masukkan deskripsi</string>
+</resources>

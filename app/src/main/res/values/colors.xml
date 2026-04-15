@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+        <color name="abutua">#E5E5EA</color>
+        <color name="putih">#FFFFFF</color>
+        <color name="hitam">#000000</color>
+        <color name="abu_muda">#F2F2F2</color>
+        <color name="abu_teks">#8E8E93</color>
+        <color name="biru_ios">#007AFF</color>
+        <color name="merah">#DD4B40</color>
+        <color name="hijau">#34C759</color>
+        <color name="kuning">#FFCC00</color>
+        <color name="jingga">#FF9500</color>
+        <color name="ungu">#AF52DE</color>
+        <color name="latar_belakang">#E5E5EA</color>
+        <color name="transparan_setengah">#80FFFFFF</color>
+</resources>
